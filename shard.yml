@@ -1,0 +1,10 @@
+name: ara3247
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Clockmaking Stock Keeper — tracks brass gear set stock cover, reorder point and order size for a clockmaking workshop (ARA 3247, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3247:
+    main: src/main.cr
