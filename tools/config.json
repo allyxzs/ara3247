@@ -1,0 +1,33 @@
+{
+ "n": 3247,
+ "name": "Clockmaking Stock Keeper",
+ "function": "tracks brass gear set stock cover, reorder point and order size for a clockmaking workshop",
+ "palette": "#facc15",
+ "layout": "orbit",
+ "port": 32470,
+ "defaults": [
+  40.0,
+  6.0,
+  2.0,
+  1.0
+ ],
+ "result": [
+  6.67,
+  18.0,
+  2.0,
+  1152.0
+ ],
+ "inputs": [
+  "Current stock (sets)",
+  "Use per week",
+  "Supplier lead time (weeks)",
+  "Safety cover (weeks)"
+ ],
+ "outputs": [
+  "Weeks of cover",
+  "Reorder point",
+  "Suggested order (sets)",
+  "Stock value at risk"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"30\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"14\" stroke-dasharray=\"12 9\"/><circle cx=\"60\" cy=\"60\" r=\"12\" fill=\"#facc15\"/></svg>"
+}
